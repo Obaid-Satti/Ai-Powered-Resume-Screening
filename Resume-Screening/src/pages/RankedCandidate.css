@@ -1,0 +1,254 @@
+/* Enhanced Bootstrap RankedCandidate Styles */
+
+/* Hero Section Enhancements */
+.hero-section {
+  position: relative;
+  overflow: hidden;
+}
+
+.hero-bg-pattern {
+  position: absolute;
+  top: -50%;
+  right: -20%;
+  width: 300px;
+  height: 300px;
+  background: radial-gradient(circle, rgba(255,255,255,0.1) 0%, transparent 70%);
+  border-radius: 50%;
+  animation: float 6s ease-in-out infinite;
+}
+
+.hero-bg-pattern::before {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: -100px;
+  width: 200px;
+  height: 200px;
+  background: radial-gradient(circle, rgba(255,255,255,0.05) 0%, transparent 70%);
+  border-radius: 50%;
+  animation: float 4s ease-in-out infinite reverse;
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-20px);
+  }
+}
+
+/* Card Hover Effects */
+.card {
+  transition: all 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-2px);
+}
+
+/* Table Enhancements */
+.table tbody tr {
+  transition: all 0.3s ease;
+}
+
+.table tbody tr:hover {
+  transform: scale(1.01);
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+/* Badge Animations */
+.badge {
+  transition: all 0.3s ease;
+}
+
+.badge:hover {
+  transform: scale(1.05);
+}
+
+/* Button Enhancements */
+.btn {
+  transition: all 0.3s ease;
+  border-width: 2px;
+}
+
+.btn:hover {
+  transform: translateY(-1px);
+}
+
+.btn-outline-light:hover {
+  box-shadow: 0 4px 15px rgba(255,255,255,0.3);
+}
+
+.btn-outline-primary:hover {
+  box-shadow: 0 4px 15px rgba(13,110,253,0.3);
+}
+
+/* Form Select Enhancements */
+.form-select {
+  transition: all 0.3s ease;
+}
+
+.form-select:focus {
+  transform: scale(1.02);
+  box-shadow: 0 0 0 0.2rem rgba(13,110,253,0.25);
+}
+
+/* Loading Animation */
+.spinner-border {
+  animation: spin 1s linear infinite;
+}
+
+/* Mobile Card Enhancements */
+@media (max-width: 991.98px) {
+  .card-body {
+    padding: 1rem;
+  }
+  
+  .hero-section {
+    padding: 2rem 1.5rem;
+  }
+  
+  .display-4 {
+    font-size: 2rem;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .hero-section {
+    padding: 1.5rem 1rem;
+  }
+  
+  .display-4 {
+    font-size: 1.5rem;
+  }
+  
+  .lead {
+    font-size: 1rem;
+  }
+}
+
+/* Custom Scrollbar for Table */
+.table-responsive::-webkit-scrollbar {
+  height: 8px;
+}
+
+.table-responsive::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 4px;
+}
+
+.table-responsive::-webkit-scrollbar-thumb {
+  background: #c1c1c1;
+  border-radius: 4px;
+}
+
+.table-responsive::-webkit-scrollbar-thumb:hover {
+  background: #a8a8a8;
+}
+
+/* Pulse Animation for Top Performer */
+@keyframes pulse {
+  0% {
+    box-shadow: 0 0 0 0 rgba(255,193,7,0.7);
+  }
+  70% {
+    box-shadow: 0 0 0 10px rgba(255,193,7,0);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(255,193,7,0);
+  }
+}
+
+.table-warning .badge.bg-warning {
+  animation: pulse 2s infinite;
+}
+
+/* Gradient Text Effect */
+.text-gradient {
+  background: linear-gradient(45deg, #007bff, #6f42c1);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Skills Badge Hover Effect */
+.badge.bg-light:hover {
+  background: linear-gradient(45deg, #007bff, #0056b3) !important;
+  color: white !important;
+  transform: translateY(-1px);
+}
+
+/* Icon Enhancements */
+.bi {
+  transition: all 0.3s ease;
+}
+
+/* Custom Shadow Classes */
+.shadow-custom {
+  box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15) !important;
+}
+
+.shadow-custom-lg {
+  box-shadow: 0 1rem 3rem rgba(0, 0, 0, 0.175) !important;
+}
+
+/* Responsive Typography */
+@media (max-width: 768px) {
+  .fs-4 {
+    font-size: 1.2rem !important;
+  }
+  
+  .fs-2 {
+    font-size: 1.5rem !important;
+  }
+}
+
+/* Print Styles */
+@media print {
+  .btn, .card-header {
+    display: none !important;
+  }
+  
+  .card {
+    border: 1px solid #dee2e6 !important;
+    box-shadow: none !important;
+  }
+  
+  .bg-primary, .bg-warning, .bg-success {
+    background: transparent !important;
+    color: #000 !important;
+    border: 1px solid #000 !important;
+  }
+}
+
+/* Accessibility Enhancements */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* High Contrast Mode */
+@media (prefers-contrast: high) {
+  .card {
+    border: 2px solid #000 !important;
+  }
+  
+  .text-muted {
+    color: #000 !important;
+  }
+  
+  .bg-light {
+    background-color: #fff !important;
+    border: 1px solid #000 !important;
+  }
+}
+
+/* Focus Indicators */
+.btn:focus, .form-select:focus, .card:focus {
+  outline: 2px solid #007bff;
+  outline-offset: 2px;
+}
